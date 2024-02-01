@@ -1,6 +1,6 @@
 aa49c6a672df
 ================
-2024-02-01 16:25:35 UTC
+2024-02-01 17:18:15 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -18,7 +18,7 @@ and based on the amd64 architecture image.*
 |:--------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | ImageID       | `sha256:aa49c6a672dfc7b726761b4304b8257a41c72b602b57f866cee3e81200f1ba16`                                                                                                                                                                                                                                               |
 | RepoTags      | `shug0131/rstudio:4`, `shug0131/rstudio:4.3`, `shug0131/rstudio:4.3.2`, `shug0131/rstudio:latest`, `ghcr.io/shug0131/rstudio:4`, `ghcr.io/shug0131/rstudio:4.3`, `ghcr.io/shug0131/rstudio:4.3.2`, `ghcr.io/shug0131/rstudio:latest`                                                                                    |
-| RepoDigests   | `shug0131/rstudio@sha256:525a2eba2846118a5fe839e4faab56aaffa31e9f7ac424785b762d82dad3f026`, `ghcr.io/shug0131/rstudio@sha256:525a2eba2846118a5fe839e4faab56aaffa31e9f7ac424785b762d82dad3f026`                                                                                                                          |
+| RepoDigests   | `shug0131/rstudio@sha256:eac10be35d9c8acd410a3c18c3f1410745bec151632844d4d23543eefed76f5b`, `ghcr.io/shug0131/rstudio@sha256:eac10be35d9c8acd410a3c18c3f1410745bec151632844d4d23543eefed76f5b`                                                                                                                          |
 | ImageSource   | <https://github.com/rocker-org/rocker-versioned2>                                                                                                                                                                                                                                                                       |
 | ImageRevision | d9b171ced2c337852f050cd17515cd721993b177                                                                                                                                                                                                                                                                                |
 | BaseImage     | `docker.io/shug0131/r-ver:4.3.2`                                                                                                                                                                                                                                                                                        |
@@ -33,7 +33,7 @@ You can install this image with a command with a RepoDigests, like the
 following:
 
 ``` shell
-docker pull shug0131/rstudio@sha256:525a2eba2846118a5fe839e4faab56aaffa31e9f7ac424785b762d82dad3f026
+docker pull shug0131/rstudio@sha256:eac10be35d9c8acd410a3c18c3f1410745bec151632844d4d23543eefed76f5b
 ```
 
 ### Platforms

@@ -1,6 +1,6 @@
 f081dab7c63d
 ================
-2024-02-01 16:25:38 UTC
+2024-02-01 17:18:17 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -18,7 +18,7 @@ and based on the amd64 architecture image.*
 |:--------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | ImageID       | `sha256:f081dab7c63d143ad8dc0a06f53214b7d0f5ce805bfbbc00fe5ede222235ce7a`                                                                                                                                            |
 | RepoTags      | `shug0131/r-ver:4`, `shug0131/r-ver:4.3`, `shug0131/r-ver:4.3.2`, `shug0131/r-ver:latest`, `ghcr.io/shug0131/r-ver:4`, `ghcr.io/shug0131/r-ver:4.3`, `ghcr.io/shug0131/r-ver:4.3.2`, `ghcr.io/shug0131/r-ver:latest` |
-| RepoDigests   | `shug0131/r-ver@sha256:0923eff8a062f8a4105b299426ee681c7d839db9c7a1a9a73c40076ef31ff1b3`, `ghcr.io/shug0131/r-ver@sha256:0923eff8a062f8a4105b299426ee681c7d839db9c7a1a9a73c40076ef31ff1b3`                           |
+| RepoDigests   | `shug0131/r-ver@sha256:cf5671aaf10501f2efd463e793fbc3e06fe2c51e3bcaa92e5efad5d1ee5b7f93`, `ghcr.io/shug0131/r-ver@sha256:cf5671aaf10501f2efd463e793fbc3e06fe2c51e3bcaa92e5efad5d1ee5b7f93`                           |
 | ImageSource   | <https://github.com/rocker-org/rocker-versioned2>                                                                                                                                                                    |
 | ImageRevision | d9b171ced2c337852f050cd17515cd721993b177                                                                                                                                                                             |
 | BaseImage     | `docker.io/library/ubuntu:jammy`                                                                                                                                                                                     |
@@ -33,7 +33,7 @@ You can install this image with a command with a RepoDigests, like the
 following:
 
 ``` shell
-docker pull shug0131/r-ver@sha256:0923eff8a062f8a4105b299426ee681c7d839db9c7a1a9a73c40076ef31ff1b3
+docker pull shug0131/r-ver@sha256:cf5671aaf10501f2efd463e793fbc3e06fe2c51e3bcaa92e5efad5d1ee5b7f93
 ```
 
 ### Platforms

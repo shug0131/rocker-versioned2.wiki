@@ -1,6 +1,6 @@
 fa694ee1e81c
 ================
-2024-02-01 16:25:39 UTC
+2024-02-01 17:18:18 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -18,7 +18,7 @@ and based on the amd64 architecture image.*
 |:--------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | ImageID       | `sha256:fa694ee1e81c4607eb3dc985d33855f15d5d0c08c024699366531ad6dc8938e0`                                                                                                                                                                                                                                                                                                                                                            |
 | RepoTags      | `shug0131/cctu:4`, `shug0131/cctu:4.3`, `shug0131/cctu:4.3.2`, `shug0131/cctu:latest`, `ghcr.io/shug0131/cctu:4`, `ghcr.io/shug0131/cctu:4.3`, `ghcr.io/shug0131/cctu:4.3.2`, `ghcr.io/shug0131/cctu:latest`                                                                                                                                                                                                                         |
-| RepoDigests   | `shug0131/cctu@sha256:a802179ebb087f0abba2c5a3607c63454aef83c30c89296088bb02c25a192ca7`, `ghcr.io/shug0131/cctu@sha256:a802179ebb087f0abba2c5a3607c63454aef83c30c89296088bb02c25a192ca7`                                                                                                                                                                                                                                             |
+| RepoDigests   | `shug0131/cctu@sha256:6be30aa1c8b021559a013cbd164271ed8165397033cf634fca6f9c8d61139e73`, `ghcr.io/shug0131/cctu@sha256:6be30aa1c8b021559a013cbd164271ed8165397033cf634fca6f9c8d61139e73`                                                                                                                                                                                                                                             |
 | ImageSource   | <https://github.com/rocker-org/rocker-versioned2>                                                                                                                                                                                                                                                                                                                                                                                    |
 | ImageRevision | d9b171ced2c337852f050cd17515cd721993b177                                                                                                                                                                                                                                                                                                                                                                                             |
 | BaseImage     | `docker.io/shug0131/verse:4.3.2`                                                                                                                                                                                                                                                                                                                                                                                                     |
@@ -33,7 +33,7 @@ You can install this image with a command with a RepoDigests, like the
 following:
 
 ``` shell
-docker pull shug0131/cctu@sha256:a802179ebb087f0abba2c5a3607c63454aef83c30c89296088bb02c25a192ca7
+docker pull shug0131/cctu@sha256:6be30aa1c8b021559a013cbd164271ed8165397033cf634fca6f9c8d61139e73
 ```
 
 ### Platforms

@@ -1,6 +1,6 @@
 a349ad85386a
 ================
-2024-02-01 16:25:35 UTC
+2024-02-01 17:18:14 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -18,7 +18,7 @@ and based on the amd64 architecture image.*
 |:--------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | ImageID       | `sha256:a349ad85386ab79b46d2c7922c04a98a7f08932132c9ff2fb1738d3f61b6ce48`                                                                                                                                                                                                                                                                                                                                       |
 | RepoTags      | `shug0131/verse:4`, `shug0131/verse:4.3`, `shug0131/verse:4.3.2`, `shug0131/verse:latest`, `ghcr.io/shug0131/verse:4`, `ghcr.io/shug0131/verse:4.3`, `ghcr.io/shug0131/verse:4.3.2`, `ghcr.io/shug0131/verse:latest`                                                                                                                                                                                            |
-| RepoDigests   | `shug0131/verse@sha256:6c28c93cfe1edb77753c7df8597793b951f24569b8c1c93a5b8e86fcc39f5547`, `ghcr.io/shug0131/verse@sha256:6c28c93cfe1edb77753c7df8597793b951f24569b8c1c93a5b8e86fcc39f5547`                                                                                                                                                                                                                      |
+| RepoDigests   | `shug0131/verse@sha256:49de7888c1caba1032a6c29cf0e946926b4ee55e6ed73872d756e4dec334c3d6`, `ghcr.io/shug0131/verse@sha256:49de7888c1caba1032a6c29cf0e946926b4ee55e6ed73872d756e4dec334c3d6`                                                                                                                                                                                                                      |
 | ImageSource   | <https://github.com/rocker-org/rocker-versioned2>                                                                                                                                                                                                                                                                                                                                                               |
 | ImageRevision | d9b171ced2c337852f050cd17515cd721993b177                                                                                                                                                                                                                                                                                                                                                                        |
 | BaseImage     | `docker.io/shug0131/tidyverse:4.3.2`                                                                                                                                                                                                                                                                                                                                                                            |
@@ -33,7 +33,7 @@ You can install this image with a command with a RepoDigests, like the
 following:
 
 ``` shell
-docker pull shug0131/verse@sha256:6c28c93cfe1edb77753c7df8597793b951f24569b8c1c93a5b8e86fcc39f5547
+docker pull shug0131/verse@sha256:49de7888c1caba1032a6c29cf0e946926b4ee55e6ed73872d756e4dec334c3d6
 ```
 
 ### Platforms
