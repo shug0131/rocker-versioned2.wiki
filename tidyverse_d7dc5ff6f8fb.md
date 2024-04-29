@@ -1,6 +1,6 @@
 d7dc5ff6f8fb
 ================
-2024-04-29 12:17:00 UTC
+2024-04-29 12:31:49 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -18,7 +18,7 @@ and based on the amd64 architecture image.*
 |:--------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | ImageID       | `sha256:d7dc5ff6f8fb4f757a989b67c9d6dea4454f8656157f9dacc991b3d5f4391ef7`                                                                                                                                                                                                                                                   |
 | RepoTags      | `shug0131/tidyverse:4.3`, `shug0131/tidyverse:4.3.3`, `ghcr.io/shug0131/tidyverse:4.3`, `ghcr.io/shug0131/tidyverse:4.3.3`                                                                                                                                                                                                  |
-| RepoDigests   | `shug0131/tidyverse@sha256:87b3c3595d18de4a04a6b8cb9df0d7c46c170debc3a16015e66616d51cac3b9b`, `ghcr.io/shug0131/tidyverse@sha256:87b3c3595d18de4a04a6b8cb9df0d7c46c170debc3a16015e66616d51cac3b9b`                                                                                                                          |
+| RepoDigests   | `shug0131/tidyverse@sha256:e5e15bf3a894545270f7b32d6fa9106f9da9d1d29c6f21531280cb27134cdd27`, `ghcr.io/shug0131/tidyverse@sha256:e5e15bf3a894545270f7b32d6fa9106f9da9d1d29c6f21531280cb27134cdd27`                                                                                                                          |
 | ImageSource   | <https://github.com/rocker-org/rocker-versioned2>                                                                                                                                                                                                                                                                           |
 | ImageRevision | 1b13a3b86a4d922c2eb865744ad988306abb7c0e                                                                                                                                                                                                                                                                                    |
 | BaseImage     | `docker.io/shug0131/rstudio:4.3.3`                                                                                                                                                                                                                                                                                          |
@@ -33,7 +33,7 @@ You can install this image with a command with a RepoDigests, like the
 following:
 
 ``` shell
-docker pull shug0131/tidyverse@sha256:87b3c3595d18de4a04a6b8cb9df0d7c46c170debc3a16015e66616d51cac3b9b
+docker pull shug0131/tidyverse@sha256:e5e15bf3a894545270f7b32d6fa9106f9da9d1d29c6f21531280cb27134cdd27
 ```
 
 ### Platforms
