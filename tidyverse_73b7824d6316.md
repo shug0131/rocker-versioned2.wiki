@@ -1,6 +1,6 @@
 73b7824d6316
 ================
-2024-04-29 12:31:40 UTC
+2024-05-08 08:04:58 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,7 +9,7 @@
   - [R packages](#r-packages)
 
 *This report was generated from
-[`1b13a3b`](https://github.com/rocker-org/rocker-versioned2/tree/1b13a3b86a4d922c2eb865744ad988306abb7c0e),
+[`d2599db`](https://github.com/rocker-org/rocker-versioned2/tree/d2599dbc4ab9dfce0805f8ff04e6461ea44ea59f),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -17,8 +17,8 @@ and based on the amd64 architecture image.*
 | name          | value                                                                                                                                                                                                                                                                                                                       |
 |:--------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | ImageID       | `sha256:73b7824d63160111e615c18b8d23147d24cd39de9cf6f46a2270eb28c5bc62ab`                                                                                                                                                                                                                                                   |
-| RepoTags      | `ghcr.io/shug0131/tidyverse:4.3.1`                                                                                                                                                                                                                                                                                          |
-| RepoDigests   | `ghcr.io/shug0131/tidyverse@sha256:60f34c6f1de3cb46534414475149b0c9441151bfffc76f86ab4a1fb5bd329d03`                                                                                                                                                                                                                        |
+| RepoTags      | `shug0131/tidyverse:4.3.1`, `ghcr.io/shug0131/tidyverse:4.3.1`                                                                                                                                                                                                                                                              |
+| RepoDigests   | `shug0131/tidyverse@sha256:60f34c6f1de3cb46534414475149b0c9441151bfffc76f86ab4a1fb5bd329d03`, `ghcr.io/shug0131/tidyverse@sha256:60f34c6f1de3cb46534414475149b0c9441151bfffc76f86ab4a1fb5bd329d03`                                                                                                                          |
 | ImageSource   | <https://github.com/rocker-org/rocker-versioned2>                                                                                                                                                                                                                                                                           |
 | ImageRevision | 1b13a3b86a4d922c2eb865744ad988306abb7c0e                                                                                                                                                                                                                                                                                    |
 | BaseImage     | `docker.io/shug0131/rstudio:4.3.1`                                                                                                                                                                                                                                                                                          |
@@ -33,16 +33,17 @@ You can install this image with a command with a RepoDigests, like the
 following:
 
 ``` shell
-docker pull ghcr.io/shug0131/tidyverse@sha256:60f34c6f1de3cb46534414475149b0c9441151bfffc76f86ab4a1fb5bd329d03
+docker pull shug0131/tidyverse@sha256:60f34c6f1de3cb46534414475149b0c9441151bfffc76f86ab4a1fb5bd329d03
 ```
 
 ### Platforms
 
 The digests for each platform are as follows.
 
-| platform    | RepoDigests                                                                                          |
-|:------------|:-----------------------------------------------------------------------------------------------------|
-| linux/amd64 | `ghcr.io/shug0131/tidyverse@sha256:25e3a6df8dd0a96918de99c7cb999aa452336b86f89321f01f3f3f290df690c0` |
+| platform    | RepoDigests                                                                                            |
+|:------------|:-------------------------------------------------------------------------------------------------------|
+| linux/amd64 | `docker.io/shug0131/tidyverse@sha256:25e3a6df8dd0a96918de99c7cb999aa452336b86f89321f01f3f3f290df690c0` |
+| linux/amd64 | `ghcr.io/shug0131/tidyverse@sha256:25e3a6df8dd0a96918de99c7cb999aa452336b86f89321f01f3f3f290df690c0`   |
 
 ## Installed packages
 
