@@ -1,6 +1,6 @@
 2291f1324ec3
 ================
-2024-05-08 08:04:54 UTC
+2024-05-29 10:55:10 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,25 +9,25 @@
   - [R packages](#r-packages)
 
 *This report was generated from
-[`d2599db`](https://github.com/rocker-org/rocker-versioned2/tree/d2599dbc4ab9dfce0805f8ff04e6461ea44ea59f),
+[`acc423d`](https://github.com/rocker-org/rocker-versioned2/tree/acc423db602f4acbc9bab65f4dceac07b38bfd48),
 and based on the amd64 architecture image.*
 
 ## Image info
 
-| name          | value                                                                                                                                                                                                                                                                                                                       |
-|:--------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ImageID       | `sha256:2291f1324ec379b28b58fd993848dc2b137a558fa337a3c4190d099e3b02cad0`                                                                                                                                                                                                                                                   |
-| RepoTags      | `shug0131/tidyverse:4.3.0`, `ghcr.io/shug0131/tidyverse:4.3.0`                                                                                                                                                                                                                                                              |
-| RepoDigests   | `shug0131/tidyverse@sha256:f3e01415a4d8201a5b7c1e3ddcce827b92e1693f236f5c45e403305ff18aa238`, `ghcr.io/shug0131/tidyverse@sha256:f3e01415a4d8201a5b7c1e3ddcce827b92e1693f236f5c45e403305ff18aa238`                                                                                                                          |
-| ImageSource   | <https://github.com/rocker-org/rocker-versioned2>                                                                                                                                                                                                                                                                           |
-| ImageRevision | 1b13a3b86a4d922c2eb865744ad988306abb7c0e                                                                                                                                                                                                                                                                                    |
-| BaseImage     | `docker.io/shug0131/rstudio:4.3.0`                                                                                                                                                                                                                                                                                          |
-| CreatedTime   | 2024-04-29T11:28:19.977535064Z                                                                                                                                                                                                                                                                                              |
-| Size          | 2,280MB                                                                                                                                                                                                                                                                                                                     |
-| Env           | PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R_VERSION=4.3.0, R_HOME=/usr/local/lib/R, TZ=Etc/UTC, CRAN=<https://p3m.dev/cran/__linux__/jammy/2023-06-15>, LANG=en_US.UTF-8, S6_VERSION=v2.1.0.2, RSTUDIO_VERSION=2023.06.0+421, DEFAULT_USER=rstudio, PANDOC_VERSION=default, QUARTO_VERSION=default |
-| ExposedPorts  | 8787/tcp                                                                                                                                                                                                                                                                                                                    |
-| Entrypoint    |                                                                                                                                                                                                                                                                                                                             |
-| Cmd           | \["/init"\]                                                                                                                                                                                                                                                                                                                 |
+| name | value |
+|:---|:---|
+| ImageID | `sha256:2291f1324ec379b28b58fd993848dc2b137a558fa337a3c4190d099e3b02cad0` |
+| RepoTags | `shug0131/tidyverse:4.3.0`, `ghcr.io/shug0131/tidyverse:4.3.0` |
+| RepoDigests | `shug0131/tidyverse@sha256:f3e01415a4d8201a5b7c1e3ddcce827b92e1693f236f5c45e403305ff18aa238`, `ghcr.io/shug0131/tidyverse@sha256:f3e01415a4d8201a5b7c1e3ddcce827b92e1693f236f5c45e403305ff18aa238` |
+| ImageSource | <https://github.com/rocker-org/rocker-versioned2> |
+| ImageRevision | 1b13a3b86a4d922c2eb865744ad988306abb7c0e |
+| BaseImage | `docker.io/shug0131/rstudio:4.3.0` |
+| CreatedTime | 2024-04-29T11:28:19.977535064Z |
+| Size | 2,280MB |
+| Env | PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R_VERSION=4.3.0, R_HOME=/usr/local/lib/R, TZ=Etc/UTC, CRAN=<https://p3m.dev/cran/__linux__/jammy/2023-06-15>, LANG=en_US.UTF-8, S6_VERSION=v2.1.0.2, RSTUDIO_VERSION=2023.06.0+421, DEFAULT_USER=rstudio, PANDOC_VERSION=default, QUARTO_VERSION=default |
+| ExposedPorts | 8787/tcp |
+| Entrypoint |  |
+| Cmd | \["/init"\] |
 
 You can install this image with a command with a RepoDigests, like the
 following:
@@ -40,10 +40,10 @@ docker pull shug0131/tidyverse@sha256:f3e01415a4d8201a5b7c1e3ddcce827b92e1693f23
 
 The digests for each platform are as follows.
 
-| platform    | RepoDigests                                                                                            |
-|:------------|:-------------------------------------------------------------------------------------------------------|
+| platform | RepoDigests |
+|:---|:---|
 | linux/amd64 | `docker.io/shug0131/tidyverse@sha256:a273813f552b3cbdb9c8fc1cbaf80f5b2c4b4119a872c6ef080f435fd3e107ff` |
-| linux/amd64 | `ghcr.io/shug0131/tidyverse@sha256:a273813f552b3cbdb9c8fc1cbaf80f5b2c4b4119a872c6ef080f435fd3e107ff`   |
+| linux/amd64 | `ghcr.io/shug0131/tidyverse@sha256:a273813f552b3cbdb9c8fc1cbaf80f5b2c4b4119a872c6ef080f435fd3e107ff` |
 
 ## Installed packages
 

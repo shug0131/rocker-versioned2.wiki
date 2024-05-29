@@ -1,6 +1,6 @@
 e53fc9ab4f36
 ================
-2024-05-08 08:05:10 UTC
+2024-05-29 10:55:27 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,25 +9,25 @@ e53fc9ab4f36
   - [R packages](#r-packages)
 
 *This report was generated from
-[`d2599db`](https://github.com/rocker-org/rocker-versioned2/tree/d2599dbc4ab9dfce0805f8ff04e6461ea44ea59f),
+[`acc423d`](https://github.com/rocker-org/rocker-versioned2/tree/acc423db602f4acbc9bab65f4dceac07b38bfd48),
 and based on the amd64 architecture image.*
 
 ## Image info
 
-| name          | value                                                                                                                                                                                             |
-|:--------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ImageID       | `sha256:e53fc9ab4f36f1c9ea0bc244025c5b2f27ccefa3233cfeaca5222da8e04db7a3`                                                                                                                         |
-| RepoTags      | `shug0131/r-ver:4.3.0`, `ghcr.io/shug0131/r-ver:4.3.0`                                                                                                                                            |
-| RepoDigests   | `shug0131/r-ver@sha256:d650b73dde94d4608634fc2488d20cc68621954dec289feaaed4c3df8cfe39c2`, `ghcr.io/shug0131/r-ver@sha256:d650b73dde94d4608634fc2488d20cc68621954dec289feaaed4c3df8cfe39c2`        |
-| ImageSource   | <https://github.com/rocker-org/rocker-versioned2>                                                                                                                                                 |
-| ImageRevision | 1b13a3b86a4d922c2eb865744ad988306abb7c0e                                                                                                                                                          |
-| BaseImage     | `docker.io/library/ubuntu:jammy`                                                                                                                                                                  |
-| CreatedTime   | 2024-04-29T11:21:24.327116816Z                                                                                                                                                                    |
-| Size          | 855MB                                                                                                                                                                                             |
-| Env           | PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R_VERSION=4.3.0, R_HOME=/usr/local/lib/R, TZ=Etc/UTC, CRAN=<https://p3m.dev/cran/__linux__/jammy/2023-06-15>, LANG=en_US.UTF-8 |
-| ExposedPorts  |                                                                                                                                                                                                   |
-| Entrypoint    |                                                                                                                                                                                                   |
-| Cmd           | \["R"\]                                                                                                                                                                                           |
+| name | value |
+|:---|:---|
+| ImageID | `sha256:e53fc9ab4f36f1c9ea0bc244025c5b2f27ccefa3233cfeaca5222da8e04db7a3` |
+| RepoTags | `shug0131/r-ver:4.3.0`, `ghcr.io/shug0131/r-ver:4.3.0` |
+| RepoDigests | `shug0131/r-ver@sha256:d650b73dde94d4608634fc2488d20cc68621954dec289feaaed4c3df8cfe39c2`, `ghcr.io/shug0131/r-ver@sha256:d650b73dde94d4608634fc2488d20cc68621954dec289feaaed4c3df8cfe39c2` |
+| ImageSource | <https://github.com/rocker-org/rocker-versioned2> |
+| ImageRevision | 1b13a3b86a4d922c2eb865744ad988306abb7c0e |
+| BaseImage | `docker.io/library/ubuntu:jammy` |
+| CreatedTime | 2024-04-29T11:21:24.327116816Z |
+| Size | 855MB |
+| Env | PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R_VERSION=4.3.0, R_HOME=/usr/local/lib/R, TZ=Etc/UTC, CRAN=<https://p3m.dev/cran/__linux__/jammy/2023-06-15>, LANG=en_US.UTF-8 |
+| ExposedPorts |  |
+| Entrypoint |  |
+| Cmd | \["R"\] |
 
 You can install this image with a command with a RepoDigests, like the
 following:
@@ -40,10 +40,10 @@ docker pull shug0131/r-ver@sha256:d650b73dde94d4608634fc2488d20cc68621954dec289f
 
 The digests for each platform are as follows.
 
-| platform    | RepoDigests                                                                                        |
-|:------------|:---------------------------------------------------------------------------------------------------|
+| platform | RepoDigests |
+|:---|:---|
 | linux/amd64 | `docker.io/shug0131/r-ver@sha256:d5ccb387d38688952886600dcf05fd409a80f6879e5657057013893a8b12ed74` |
-| linux/amd64 | `ghcr.io/shug0131/r-ver@sha256:d5ccb387d38688952886600dcf05fd409a80f6879e5657057013893a8b12ed74`   |
+| linux/amd64 | `ghcr.io/shug0131/r-ver@sha256:d5ccb387d38688952886600dcf05fd409a80f6879e5657057013893a8b12ed74` |
 
 ## Installed packages
 
