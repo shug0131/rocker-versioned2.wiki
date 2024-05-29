@@ -1,6 +1,6 @@
 History of published images
 ================
-2024-05-29 13:20:24 UTC
+2024-05-29 13:54:51 UTC
 
 This wiki contains information about images built from this repository
 by GitHub Actions and published to DockerHub.  
@@ -10,7 +10,7 @@ wiki](https://github.com/rocker-org/rocker/wiki) and [the Rocker Project
 website](https://www.rocker-project.org/).
 
 *This page was generated from
-[`5f0465f`](https://github.com/rocker-org/rocker-versioned2/tree/5f0465f518f8274fdc93b45dfb3c1b35783acdc6).*
+[`2a3a6e8`](https://github.com/rocker-org/rocker-versioned2/tree/2a3a6e82f172901ffc2b4e10919f97fe10eae905).*
 
 ## Active tagged images
 
@@ -23,11 +23,11 @@ Click on the ID to see detailed information about each image.
 
 | R | ImageName | RepoTags | ID | CreatedTime |
 |:---|:---|:---|:---|:---|
-| 4.4.0 | shug0131/r-ver | `shug0131/r-ver:4.4.0`<br/>`ghcr.io/shug0131/r-ver:4.4.0`<br/>`shug0131/r-ver:4.4`<br/>`ghcr.io/shug0131/r-ver:4.4`<br/>`shug0131/r-ver:4`<br/>`ghcr.io/shug0131/r-ver:4`<br/>`shug0131/r-ver:latest`<br/>`ghcr.io/shug0131/r-ver:latest` | [aeeed2607d28](./r-ver_aeeed2607d28) | 2024-05-29 12:56:19 |
-| 4.4.0 | shug0131/rstudio | `shug0131/rstudio:4.4.0`<br/>`ghcr.io/shug0131/rstudio:4.4.0`<br/>`shug0131/rstudio:4.4`<br/>`ghcr.io/shug0131/rstudio:4.4`<br/>`shug0131/rstudio:4`<br/>`ghcr.io/shug0131/rstudio:4`<br/>`shug0131/rstudio:latest`<br/>`ghcr.io/shug0131/rstudio:latest` | [973a8a0b5aea](./rstudio_973a8a0b5aea) | 2024-05-29 12:57:03 |
-| 4.4.0 | shug0131/tidyverse | `shug0131/tidyverse:4.4.0`<br/>`ghcr.io/shug0131/tidyverse:4.4.0`<br/>`shug0131/tidyverse:4.4`<br/>`ghcr.io/shug0131/tidyverse:4.4`<br/>`shug0131/tidyverse:4`<br/>`ghcr.io/shug0131/tidyverse:4`<br/>`shug0131/tidyverse:latest`<br/>`ghcr.io/shug0131/tidyverse:latest` | [80faf01247a1](./tidyverse_80faf01247a1) | 2024-05-29 12:59:32 |
-| 4.4.0 | shug0131/verse | `shug0131/verse:4.4.0`<br/>`ghcr.io/shug0131/verse:4.4.0`<br/>`shug0131/verse:4.4`<br/>`ghcr.io/shug0131/verse:4.4`<br/>`shug0131/verse:4`<br/>`ghcr.io/shug0131/verse:4`<br/>`shug0131/verse:latest`<br/>`ghcr.io/shug0131/verse:latest` | [3f0d54aa458b](./verse_3f0d54aa458b) | 2024-05-29 13:10:37 |
-| 4.4.0 | shug0131/cctu | `shug0131/cctu:4.4.0`<br/>`ghcr.io/shug0131/cctu:4.4.0`<br/>`shug0131/cctu:4.4`<br/>`ghcr.io/shug0131/cctu:4.4`<br/>`shug0131/cctu:4`<br/>`ghcr.io/shug0131/cctu:4`<br/>`shug0131/cctu:latest`<br/>`ghcr.io/shug0131/cctu:latest` | [92593465abb5](./cctu_92593465abb5) | 2024-05-29 13:15:05 |
+| 4.4.0 | shug0131/r-ver | `shug0131/r-ver:4.4.0`<br/>`ghcr.io/shug0131/r-ver:4.4.0`<br/>`shug0131/r-ver:4.4`<br/>`ghcr.io/shug0131/r-ver:4.4`<br/>`shug0131/r-ver:4`<br/>`ghcr.io/shug0131/r-ver:4`<br/>`shug0131/r-ver:latest`<br/>`ghcr.io/shug0131/r-ver:latest` | [aad2a9e87a96](./r-ver_aad2a9e87a96) | 2024-05-29 12:56:19 |
+| 4.4.0 | shug0131/rstudio | `shug0131/rstudio:4.4.0`<br/>`ghcr.io/shug0131/rstudio:4.4.0`<br/>`shug0131/rstudio:4.4`<br/>`ghcr.io/shug0131/rstudio:4.4`<br/>`shug0131/rstudio:4`<br/>`ghcr.io/shug0131/rstudio:4`<br/>`shug0131/rstudio:latest`<br/>`ghcr.io/shug0131/rstudio:latest` | [285acb31578c](./rstudio_285acb31578c) | 2024-05-29 13:22:45 |
+| 4.4.0 | shug0131/tidyverse | `shug0131/tidyverse:4.4.0`<br/>`ghcr.io/shug0131/tidyverse:4.4.0`<br/>`shug0131/tidyverse:4.4`<br/>`ghcr.io/shug0131/tidyverse:4.4`<br/>`shug0131/tidyverse:4`<br/>`ghcr.io/shug0131/tidyverse:4`<br/>`shug0131/tidyverse:latest`<br/>`ghcr.io/shug0131/tidyverse:latest` | [62804ac6d777](./tidyverse_62804ac6d777) | 2024-05-29 13:26:18 |
+| 4.4.0 | shug0131/verse | `shug0131/verse:4.4.0`<br/>`ghcr.io/shug0131/verse:4.4.0`<br/>`shug0131/verse:4.4`<br/>`ghcr.io/shug0131/verse:4.4`<br/>`shug0131/verse:4`<br/>`ghcr.io/shug0131/verse:4`<br/>`shug0131/verse:latest`<br/>`ghcr.io/shug0131/verse:latest` | [0984db3742dd](./verse_0984db3742dd) | 2024-05-29 13:43:04 |
+| 4.4.0 | shug0131/cctu | `shug0131/cctu:4.4.0`<br/>`ghcr.io/shug0131/cctu:4.4.0`<br/>`shug0131/cctu:4.4`<br/>`ghcr.io/shug0131/cctu:4.4`<br/>`shug0131/cctu:4`<br/>`ghcr.io/shug0131/cctu:4`<br/>`shug0131/cctu:latest`<br/>`ghcr.io/shug0131/cctu:latest` | [b0a804771355](./cctu_b0a804771355) | 2024-05-29 13:49:27 |
 | 4.3.3 | shug0131/r-ver | `shug0131/r-ver:4.3.3`<br/>`ghcr.io/shug0131/r-ver:4.3.3`<br/>`shug0131/r-ver:4.3`<br/>`ghcr.io/shug0131/r-ver:4.3` | [56918f398a9d](./r-ver_56918f398a9d) | 2024-04-29 11:20:39 |
 | 4.3.3 | shug0131/rstudio | `shug0131/rstudio:4.3.3`<br/>`ghcr.io/shug0131/rstudio:4.3.3`<br/>`shug0131/rstudio:4.3`<br/>`ghcr.io/shug0131/rstudio:4.3` | [9647ab0ec2ce](./rstudio_9647ab0ec2ce) | 2024-04-29 11:21:50 |
 | 4.3.3 | shug0131/tidyverse | `shug0131/tidyverse:4.3.3`<br/>`ghcr.io/shug0131/tidyverse:4.3.3`<br/>`shug0131/tidyverse:4.3`<br/>`ghcr.io/shug0131/tidyverse:4.3` | [d7dc5ff6f8fb](./tidyverse_d7dc5ff6f8fb) | 2024-04-29 11:25:01 |
