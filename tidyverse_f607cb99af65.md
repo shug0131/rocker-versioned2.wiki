@@ -1,6 +1,6 @@
 f607cb99af65
 ================
-2024-05-31 07:36:49 UTC
+2024-06-17 08:18:41 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,7 +9,7 @@ f607cb99af65
   - [R packages](#r-packages)
 
 *This report was generated from
-[`52df68a`](https://github.com/rocker-org/rocker-versioned2/tree/52df68ae1156d399b38d124077795a6d4d5b91e9),
+[`b015334`](https://github.com/rocker-org/rocker-versioned2/tree/b015334c7d6f2f8ff3c5109da015f6b3aeeb804b),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -17,7 +17,7 @@ and based on the amd64 architecture image.*
 | name | value |
 |:---|:---|
 | ImageID | `sha256:f607cb99af6578e8e3c5df89a8388f452906e2a41bdda7c26e6ad4866367918d` |
-| RepoTags | `shug0131/tidyverse:4`, `shug0131/tidyverse:4.4`, `shug0131/tidyverse:4.4.0`, `shug0131/tidyverse:latest`, `ghcr.io/shug0131/tidyverse:4`, `ghcr.io/shug0131/tidyverse:4.4`, `ghcr.io/shug0131/tidyverse:4.4.0`, `ghcr.io/shug0131/tidyverse:latest` |
+| RepoTags | `shug0131/tidyverse:4`, `shug0131/tidyverse:4.4`, `shug0131/tidyverse:latest`, `ghcr.io/shug0131/tidyverse:4`, `ghcr.io/shug0131/tidyverse:4.4`, `ghcr.io/shug0131/tidyverse:latest` |
 | RepoDigests | `shug0131/tidyverse@sha256:3d309a305ec0e9a4005195dbcb23167bf392b0ec4b4aefd0b9bd8c1dc4bbffa0`, `ghcr.io/shug0131/tidyverse@sha256:3d309a305ec0e9a4005195dbcb23167bf392b0ec4b4aefd0b9bd8c1dc4bbffa0` |
 | ImageSource | <https://github.com/rocker-org/rocker-versioned2> |
 | ImageRevision | 52df68ae1156d399b38d124077795a6d4d5b91e9 |

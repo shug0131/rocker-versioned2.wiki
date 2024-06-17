@@ -1,6 +1,6 @@
 6fd1eefea4bc
 ================
-2024-05-31 07:36:36 UTC
+2024-06-17 08:18:28 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,7 +9,7 @@
   - [R packages](#r-packages)
 
 *This report was generated from
-[`52df68a`](https://github.com/rocker-org/rocker-versioned2/tree/52df68ae1156d399b38d124077795a6d4d5b91e9),
+[`b015334`](https://github.com/rocker-org/rocker-versioned2/tree/b015334c7d6f2f8ff3c5109da015f6b3aeeb804b),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -17,7 +17,7 @@ and based on the amd64 architecture image.*
 | name | value |
 |:---|:---|
 | ImageID | `sha256:6fd1eefea4bc28bd30b7ae1cc571f181faed788ac3d1f91149d1fcb816f727dd` |
-| RepoTags | `shug0131/cctu:4`, `shug0131/cctu:4.4`, `shug0131/cctu:4.4.0`, `shug0131/cctu:latest`, `ghcr.io/shug0131/cctu:4`, `ghcr.io/shug0131/cctu:4.4`, `ghcr.io/shug0131/cctu:4.4.0`, `ghcr.io/shug0131/cctu:latest` |
+| RepoTags | `shug0131/cctu:4`, `shug0131/cctu:4.4`, `shug0131/cctu:latest`, `ghcr.io/shug0131/cctu:4`, `ghcr.io/shug0131/cctu:4.4`, `ghcr.io/shug0131/cctu:latest` |
 | RepoDigests | `shug0131/cctu@sha256:0cb8f6c63b12cde22165dc30e014947f48aa5828f463e2cf40b1bf1b2164d67a`, `ghcr.io/shug0131/cctu@sha256:0cb8f6c63b12cde22165dc30e014947f48aa5828f463e2cf40b1bf1b2164d67a` |
 | ImageSource | <https://github.com/rocker-org/rocker-versioned2> |
 | ImageRevision | 52df68ae1156d399b38d124077795a6d4d5b91e9 |

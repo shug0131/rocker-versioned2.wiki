@@ -1,6 +1,6 @@
 acd41e84bfdc
 ================
-2024-05-31 07:36:43 UTC
+2024-06-17 08:18:36 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,7 +9,7 @@ acd41e84bfdc
   - [R packages](#r-packages)
 
 *This report was generated from
-[`52df68a`](https://github.com/rocker-org/rocker-versioned2/tree/52df68ae1156d399b38d124077795a6d4d5b91e9),
+[`b015334`](https://github.com/rocker-org/rocker-versioned2/tree/b015334c7d6f2f8ff3c5109da015f6b3aeeb804b),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -17,7 +17,7 @@ and based on the amd64 architecture image.*
 | name | value |
 |:---|:---|
 | ImageID | `sha256:acd41e84bfdcbb242261fa6c445b479676a79438b2b24d7befcff9c219226de0` |
-| RepoTags | `shug0131/rstudio:4`, `shug0131/rstudio:4.4`, `shug0131/rstudio:4.4.0`, `shug0131/rstudio:latest`, `ghcr.io/shug0131/rstudio:4`, `ghcr.io/shug0131/rstudio:4.4`, `ghcr.io/shug0131/rstudio:4.4.0`, `ghcr.io/shug0131/rstudio:latest` |
+| RepoTags | `shug0131/rstudio:4`, `shug0131/rstudio:4.4`, `shug0131/rstudio:latest`, `ghcr.io/shug0131/rstudio:4`, `ghcr.io/shug0131/rstudio:4.4`, `ghcr.io/shug0131/rstudio:latest` |
 | RepoDigests | `shug0131/rstudio@sha256:240ead645ec575a30ce7a8a0f84636a33dabf10130a6e88f91c6aa6ab6f50a48`, `ghcr.io/shug0131/rstudio@sha256:240ead645ec575a30ce7a8a0f84636a33dabf10130a6e88f91c6aa6ab6f50a48` |
 | ImageSource | <https://github.com/rocker-org/rocker-versioned2> |
 | ImageRevision | 52df68ae1156d399b38d124077795a6d4d5b91e9 |

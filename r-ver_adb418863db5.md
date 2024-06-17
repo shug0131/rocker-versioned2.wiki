@@ -1,6 +1,6 @@
 adb418863db5
 ================
-2024-05-31 07:36:45 UTC
+2024-06-17 08:18:37 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,7 +9,7 @@ adb418863db5
   - [R packages](#r-packages)
 
 *This report was generated from
-[`52df68a`](https://github.com/rocker-org/rocker-versioned2/tree/52df68ae1156d399b38d124077795a6d4d5b91e9),
+[`b015334`](https://github.com/rocker-org/rocker-versioned2/tree/b015334c7d6f2f8ff3c5109da015f6b3aeeb804b),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -17,7 +17,7 @@ and based on the amd64 architecture image.*
 | name | value |
 |:---|:---|
 | ImageID | `sha256:adb418863db55342e9a5308db30fca8e3bb9d16e6d503ec526a8209eb98d9b8f` |
-| RepoTags | `shug0131/r-ver:4`, `shug0131/r-ver:4.4`, `shug0131/r-ver:4.4.0`, `shug0131/r-ver:latest`, `ghcr.io/shug0131/r-ver:4`, `ghcr.io/shug0131/r-ver:4.4`, `ghcr.io/shug0131/r-ver:4.4.0`, `ghcr.io/shug0131/r-ver:latest` |
+| RepoTags | `shug0131/r-ver:4`, `shug0131/r-ver:4.4`, `shug0131/r-ver:latest`, `ghcr.io/shug0131/r-ver:4`, `ghcr.io/shug0131/r-ver:4.4`, `ghcr.io/shug0131/r-ver:latest` |
 | RepoDigests | `shug0131/r-ver@sha256:aa73b670ce889fbb95f84ae433f3d598afc7cffa621733f1a710576b3427c5dc`, `ghcr.io/shug0131/r-ver@sha256:aa73b670ce889fbb95f84ae433f3d598afc7cffa621733f1a710576b3427c5dc` |
 | ImageSource | <https://github.com/rocker-org/rocker-versioned2> |
 | ImageRevision | 52df68ae1156d399b38d124077795a6d4d5b91e9 |
